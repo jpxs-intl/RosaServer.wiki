@@ -122,6 +122,7 @@ ID | Type
 
 # Computer Color Codes
 https://en.wikipedia.org/wiki/Windows-1252#Character_set
+![embim13](https://user-images.githubusercontent.com/26438306/171258532-e92ad983-7928-4385-9885-3e0f63e64a59.png)
 
 ID | Hex | Color
 --- | --- | ---
@@ -164,15 +165,17 @@ ID | Name
 14 | No-clip vehicle
 15 | Hatchback
 16 | Test (Turbo, but weird)
-Vehicle Colors
-ID	COLOR
-00	Black
-01	Red
-02	Blue
-03	Grey
-04	White
-05	Golden
-06	Broken
+
+# Vehicle Colors
+ID | COLOR
+--- | ---
+00 | Black
+01 | Red
+02 | Blue
+03 | Grey
+04 | White
+05 | Golden
+06 | Broken
 
 # Clothing colors
 ID | Shirt | Suit
