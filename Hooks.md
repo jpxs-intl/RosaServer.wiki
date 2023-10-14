@@ -1,5 +1,7 @@
 For hooks to run, `hook.run` must be an implemented function. This function will be called with the hook name and any other arguments. If said function returns true, the default engine functionality behind it will be overridden, with a few exceptions below.
 
+`Event` hooks are hooks on functions that create networked events. These events are used to relay most of the info about the game state to the client, and ones like EventBullet are usually ran in the same engine function that runs BulletCreate.
+
 **Note:**
 - 🟠 = the default functionality behind the hook cannot be overridden. Usually called after something happens rather than before.
 - Type? = this argument can be nil.
@@ -12,7 +14,7 @@ Name | Arguments | Details
 `AccountsSave` | | Called when `server.srk` is being saved.
 `AreaCreateBlock` | int blockX, int blockY, int blockZ, **HookUnsignedInteger** flags | Called when a block is created during level loading.
 `AreaDeleteBlock` | int blockX, int blockY, int blockZ | Called when a block is deleted during level loading.
-`BulletCreate` | int type, **Vector** position, **Vector** velocity, **Player** player
+`BulletCreate` | int type, **Vector** position, **Vector** velocity, **Player** player | Called when a bullet is created, either by Lua or the engine.
 `BulletHitHuman` | **Human** human, **Bullet** bullet | Called when PhysicsBullets calls LineIntersectHuman, succeeds and checks extra stuff like player godmode, hit bones and LineIntersectResult.fraction.
 `BulletMayHit` | **Bullet** bullet | 🟠 When inside PhysicsBullets, further things will be caused by this bullet (bullet hits, human damage, etc).
 `BulletMayHitHuman` | **Bullet** bullet | 🟠 When inside LineIntersectHuman from PhysicsBullets, human damage, AI visibility checks will happen.
