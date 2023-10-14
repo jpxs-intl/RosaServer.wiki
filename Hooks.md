@@ -2,6 +2,8 @@ For hooks to run, `hook.run` must be an implemented function. This function will
 
 `Event` hooks are hooks on functions that create networked events. These events are used to relay most of the info about the game state to the client, and ones like EventBullet are usually ran in the same engine function that runs BulletCreate.
 
+`HookInteger`, `HookFloat` etc describe arguments that can be edited, and will be passed to the original game engine function as their edited value. Normal types can be edited, but the game engine functions won't receive the new values.
+
 **Note:**
 - 🟠 = the default functionality behind the hook cannot be overridden. Usually called after something happens rather than before.
 - Type? = this argument can be nil.
