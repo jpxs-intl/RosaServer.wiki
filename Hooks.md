@@ -115,8 +115,8 @@ Name | Arguments | Details
 `PostTrafficCarDestination` | | 🟠
 `PostTrafficSimulation` | | 🟠
 `PostVehicleCreate` | **Vehicle** vehicle | 🟠
-`PostVehicleDamage` | **Vehicle** veh, int damage | 🟠
-`PostVehicleDelete` | **Vehicle** veh | 🟠
+`PostVehicleDamage` | **Vehicle** vehicle, int damage | 🟠
+`PostVehicleDelete` | **Vehicle** vehicle | 🟠
 `ResetGame` | int reason | Called on the resetting of the game. Happens on round reset, day reset, etc.
 `SendConnectResponse` | string address, int port, `{ message = string }` data | Called when a player's connection failure response is being sent. `data.message` can be changed to alter the message that is sent.
 `SendPacket` | string address, int port, int packetType, int packetSize | Called when a packet is being sent over the network.
@@ -126,5 +126,5 @@ Name | Arguments | Details
 `TrafficCarDestination` | **TrafficCar** trafficCar, **HookInteger** a, **HookInteger** b, **HookInteger** c, **HookInteger** d
 `TrafficSimulation` | | Simulates traffic.
 `VehicleCreate` | **VehicleType** type, **Vector** position, **RotMatrix** rotation, int color | Called on the creation of a vehicle.
-`VehicleDamage` | **Vehicle** veh, int damage | Called on the damaging of a vehicle, whether it be bullets or collisions.
-`VehicleDelete` | **Vehicle** veh | Called on vehicle deletion.
+`VehicleDamage` | **Vehicle** vehicle, int damage | Called on the damaging of a vehicle, whether it be bullets or collisions.
+`VehicleDelete` | **Vehicle** vehicle | Called on vehicle deletion.
