@@ -37,19 +37,19 @@ Name | Arguments | Details
 `HumanCreate` | **Vector** position, **RotMatrix** rotation, **Player** player
 `HumanDamage` | **Human** human, int bone, int damage | Called when a human is being damaged.
 `HumanDelete` | **Human** human
-`HumanLimbInverseKinematics` | **Human** human, int trunkBoneID, int branchBoneID, **Vector** destination, **RotMatrix** destinationAxis, **Vector** _vecA, **HookFloat** _a, **HookFloat** rotation, **HookFloat** strength, **Vector** _vecB, **Vector** _vecC, **HookInteger** flags |
+`HumanLimbInverseKinematics` | **Human** human, int trunkBoneID, int branchBoneID, **Vector** destination, **RotMatrix** destinationAxis, **Vector** _vecA, **HookFloat** _a, **HookFloat** rotation, **HookFloat** strength, **Vector** _vecB, **Vector** _vecC, **HookInteger** flags | A hook called on every humans' limb on Physics. Enables you to control where limbs will go. Required to make animations and many other constructs.
 `InterruptSignal` | | 🟠 Called when Ctrl+C is pressed in the terminal, to clean up before exit.
 `ItemComputerInput` | **Item** computer, int character | Called when a key or key combo is being entered into a computer.
 `ItemCreate` | **ItemType** type, **Vector** position, **RotMatrix** rotation
 `ItemDelete` | **Item** item
 `ItemLink` | **Item** item, **Item**? childItem, **Human**? parentHuman, int slot
 `LineIntersectHuman` | **Human** human, **Vector** posA, **Vector** posB | Called when a line is intersecting with a human, typically a bullet.
-`LogicCoop` |
-`LogicRace` |
-`LogicRound` |
-`LogicTerminator` |
-`LogicVersus` |
-`LogicWorld` |
+`LogicCoop` | | Logic for a barely broken legacy gamemode. Probably handles death checks on bots/players to reset game.
+`LogicRace` | | Logic for a _mostly_ broken legacy gamemode. Should never be called in practice.
+`LogicRound` | | Game logic for Round mode. Controls the round mission system and in-game timer.
+`LogicTerminator` | | Game logic for Terminator mode. Controls the death announcements and in-game timer.
+`LogicVersus` | | Game logic for Versus mode. Controls money in vault depositing and in-game timer. Spawns briefcases at start of round.
+`LogicWorld` | | Game logic for World mode. Controls the mission system and in-game timer.
 `Logic` | | Called every tick, handles logic. Gamemode logic functions will not run if overridden.
 `PacketBuilding` | **Connection** connection | 🟠 When inside ServerSend, this is now the current connection whose outbound packet is being generated.
 `PhysicsBullets` | | Logic and physics for all bullets.
@@ -115,7 +115,7 @@ Name | Arguments | Details
 `PostVehicleCreate` | **Vehicle** vehicle | 🟠
 `PostVehicleDamage` | **Vehicle** veh, int damage | 🟠
 `PostVehicleDelete` | **Vehicle** veh | 🟠
-`ResetGame` | int reason
+`ResetGame` | int reason | Called on the resetting of the game. Happens on round reset, day reset, etc.
 `SendConnectResponse` | string address, int port, `{ message = string }` data | Called when a player's connection failure response is being sent. `data.message` can be changed to alter the message that is sent.
 `SendPacket` | string address, int port, int packetType, int packetSize | Called when a packet is being sent over the network.
 `ServerReceive` | | Called when incoming packets are handled and server list pings are responded to.
@@ -123,6 +123,6 @@ Name | Arguments | Details
 `TrafficCarAI` | **TrafficCar** trafficCar | Does AI logic on a traffic car every tick.
 `TrafficCarDestination` | **TrafficCar** trafficCar, **HookInteger** a, **HookInteger** b, **HookInteger** c, **HookInteger** d
 `TrafficSimulation` | | Simulates traffic.
-`VehicleCreate` | **VehicleType** type, **Vector** position, **RotMatrix** rotation, int color
-`VehicleDamage` | **Vehicle** veh, int damage
-`VehicleDelete` | **Vehicle** veh
+`VehicleCreate` | **VehicleType** type, **Vector** position, **RotMatrix** rotation, int color | Called on the creation of a vehicle.
+`VehicleDamage` | **Vehicle** veh, int damage | Called on the damaging of a vehicle, whether it be bullets or collisions.
+`VehicleDelete` | **Vehicle** veh | Called on vehicle deletion.
