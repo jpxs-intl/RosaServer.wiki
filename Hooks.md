@@ -27,11 +27,11 @@ Name | Arguments | Details
 `EventBullet` | int type, **Vector** position, **Vector** velocity, **Item** item
 `EventBulletHit` | int hitType, **Vector** position, **Vector** normal
 `EventMessage` | int speakerType, string message, int speakerID, int volumeLevel
-`EventSound` | int soundType, **Vector** pos, **HookFloat** volume, **HookFloat** pitch
+`EventSound` | int soundType, **Vector** position, **HookFloat** volume, **HookFloat** pitch
 `EventUpdateItemInfo` | **Item** item
 `EventUpdatePlayerFinance` | **Player** player
 `EventUpdatePlayer` | **Player** player
-`EventUpdateVehicle` | **Vehicle** vehicle, int updateType, int partID, **Vector** pos, **Vector** normal
+`EventUpdateVehicle` | **Vehicle** vehicle, int updateType, int partID, **Vector** position, **Vector** normal
 `GrenadeExplode` | **Item** grenade
 `HumanCollisionVehicle` | **Human** human, **Vehicle** vehicle | Called when a human is currently colliding with a vehicle.
 `HumanCreate` | **Vector** position, **RotMatrix** rotation, **Player** player
@@ -73,11 +73,11 @@ Name | Arguments | Details
 `PostEventBullet` | int type, **Vector** position, **Vector** velocity, **Item** item | 🟠
 `PostEventBulletHit` | int hitType, **Vector** position, **Vector** normal | 🟠
 `PostEventMessage` | int speakerType, string message, int speakerID, int volumeLevel | 🟠
-`PostEventSound` | int soundType, **Vector** pos, float volume, float pitch | 🟠
+`PostEventSound` | int soundType, **Vector** position, float volume, float pitch | 🟠
 `PostEventUpdateItemInfo` | **Item** item | 🟠
 `PostEventUpdatePlayerFinance` | **Player** player | 🟠
 `PostEventUpdatePlayer` | **Player** player | 🟠
-`PostEventUpdateVehicle` | **Vehicle** vehicle, int updateType, int partID, **Vector** pos, **Vector** normal | 🟠
+`PostEventUpdateVehicle` | **Vehicle** vehicle, int updateType, int partID, **Vector** position, **Vector** normal | 🟠
 `PostGrenadeExplode` | **Item** grenade | 🟠
 `PostHumanCollisionVehicle` | **Human** human, **Vehicle** vehicle | 🟠
 `PostHumanCreate` | **Human** human | 🟠
