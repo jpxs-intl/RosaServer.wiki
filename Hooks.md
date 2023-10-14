@@ -34,7 +34,7 @@ Name | Arguments | Details
 `EventUpdateVehicle` | **Vehicle** vehicle, int updateType, int partID, **Vector** position, **Vector** normal
 `GrenadeExplode` | **Item** grenade
 `HumanCollisionVehicle` | **Human** human, **Vehicle** vehicle | Called when a human is currently colliding with a vehicle.
-`HumanCreate` | **Vector** position, **RotMatrix** rotation, **Player** player
+`HumanCreate` | **Vector** position, **RotMatrix** rotation, **Player** player | Called on the creation of a human.
 `HumanDamage` | **Human** human, int bone, int damage | Called when a human is being damaged.
 `HumanDelete` | **Human** human
 `HumanLimbInverseKinematics` | **Human** human, int trunkBoneID, int branchBoneID, **Vector** destination, **RotMatrix** destinationAxis, **Vector** _vecA, **HookFloat** _a, **HookFloat** rotation, **HookFloat** strength, **Vector** _vecB, **Vector** _vecC, **HookInteger** flags | A hook called on every humans' limb on Physics. Enables you to control where limbs will go. Required to make animations and many other constructs.
