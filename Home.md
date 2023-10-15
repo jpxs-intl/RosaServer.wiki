@@ -328,3 +328,15 @@ ID | Tab
 23 | World Corporation Firing Menu
 24 | World Corporation Team Menu
 25 | World Corporation Requisition Menu
+
+# Mission Locations
+ID | Location
+--- | ---
+0 | Hondo Park
+1 | Rio Granary
+2 | Isle of Burgers
+3 | Park above the Kamel Building
+4 | Bobson Dugnutt Museum
+5 | The Mall
+6 | Gas Station
+7 | Red Cube Park
