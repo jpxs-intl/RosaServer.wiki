@@ -343,15 +343,15 @@ ID | Location
 
 
 # Mission Types
-ID | Mission
---- | ---
-0 | Acquisition from building/lab
-1 | Acquisition from towncar
-2 | Trade disk to other corp
-3 | Trade money for disk from other corp
-4 | Acquire disk from other corp by any means
-5 | Trade money for disk from other corp, three way deal
-6 | Acquire disk from other corp by any means, three way deal
-7 | Trade disk to other corp, double disk
-8 | Trade money for disk from two other corps, double disk
-9 | Acquire disk from two other corps by any means, double disk
+ID | Mission | Has team1 | Has team2
+--- | --- | --- | ---
+0 | Acquisition from building/lab | No | No
+1 | Acquisition from towncar | No | No
+2 | Trade disk to other corp | No | No
+3 | Trade money for disk from other corp | Yes | No
+4 | Acquire disk from other corp by any means | Yes | No
+5 | Trade money for disk from other corp, three way deal | Yes | No
+6 | Acquire disk from other corp by any means, three way deal | Yes | No
+7 | Trade disk to other corp, double disk | Yes | No
+8 | Trade money for disk from two other corps, double disk | Yes | Yes
+9 | Acquire disk from two other corps by any means, double disk | Yes | Yes
