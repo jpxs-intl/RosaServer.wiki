@@ -340,3 +340,18 @@ ID | Location
 5 | The Mall
 6 | Gas Station
 7 | Red Cube Park
+
+
+# Mission Types
+ID | Mission
+--- | ---
+0 | Acquisition from building/lab
+1 | Acquisition from towncar
+2 | Trade disk to other corp
+3 | Trade money for disk from other corp
+4 | Acquire disk from other corp by any means
+5 | Trade money for disk from other corp, three way deal
+6 | Acquire disk from other corp by any means, three way deal
+7 | Trade disk to other corp, double disk
+8 | Trade money for disk from two other corps, double disk
+9 | Acquire disk from two other corps by any means, double disk
