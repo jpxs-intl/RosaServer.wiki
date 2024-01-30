@@ -30,6 +30,7 @@ Name | Arguments | Details
 `EventBulletHit` | int hitType, **Vector** position, **Vector** normal
 `EventMessage` | int speakerType, string message, int speakerID, int volumeLevel
 `EventSound` | int soundType, **Vector** position, **HookFloat** volume, **HookFloat** pitch
+`EventSoundItem` | **HookInteger** soundType, **Item** item, **HookFloat** volume, **HookFloat** pitch
 `EventUpdateItemInfo` | **Item** item
 `EventUpdatePlayerFinance` | **Player** player
 `EventUpdatePlayer` | **Player** player
@@ -76,6 +77,7 @@ Name | Arguments | Details
 `PostEventBulletHit` | int hitType, **Vector** position, **Vector** normal | 🟠
 `PostEventMessage` | int speakerType, string message, int speakerID, int volumeLevel | 🟠
 `PostEventSound` | int soundType, **Vector** position, float volume, float pitch | 🟠
+`PostEventSoundItem` | int soundType, **Item** item, float volume, float pitch
 `PostEventUpdateItemInfo` | **Item** item | 🟠
 `PostEventUpdatePlayerFinance` | **Player** player | 🟠
 `PostEventUpdatePlayer` | **Player** player | 🟠
@@ -111,8 +113,8 @@ Name | Arguments | Details
 `PostSendPacket` | string address, int port, int packetType, int packetSize | 🟠
 `PostServerReceive` | | 🟠
 `PostServerSend` | | 🟠
-`PostTrafficCarAI` | | 🟠
-`PostTrafficCarDestination` | | 🟠
+`PostTrafficCarAI` | **TrafficCar** trafficCar | 🟠
+`PostTrafficCarDestination` | **TrafficCar** trafficCar, int a, int b, int c, int d | 🟠
 `PostTrafficSimulation` | | 🟠
 `PostVehicleCreate` | **Vehicle** vehicle | 🟠
 `PostVehicleDamage` | **Vehicle** vehicle, int damage | 🟠
