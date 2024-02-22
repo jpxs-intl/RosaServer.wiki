@@ -6,5 +6,7 @@
 
 Example code:
 
-`local paper = items.create(itemTypes[34], Vector(1722, 29, 1748), orientations.n)`
-`paper.memoText = "Hello World!"`
+```lua
+local paper = items.create(itemTypes[34], Vector(1722, 29, 1748), orientations.n)`
+paper.memoText = "Hello World!"
+```
