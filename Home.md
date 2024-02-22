@@ -1,3 +1,6 @@
+# Under Construction! 🚧
+This wiki is still under construction, and is not yet complete.
+
 # Globals
 Lua Documentation on all RosaServer globals is maintained [here](https://github.com/jpxs-intl/RosaServerCore/blob/master/.meta/template/globals.lua)
 
