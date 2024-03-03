@@ -87,14 +87,14 @@ Info | Field | Type | Description
 ❗| computerTopLine | integer | Which line is at the top of the screen.
 ❗| computerCursor | integer | The location of the cursor, -1 for no cursor.
 🔒| index | integer | The index of the array in memory this is (0-1023).
-. | isActive | boolean | Whether or not this exists, this can only be changed in certain phases of the tick.Ony change if you know what you're doing.
+. | isActive | boolean | Whether or not this exists, this can only be changed in certain phases of the tick.  Only change if you know what you're doing.
 . | hasPhysics | boolean | Whether this item is currently physically simulated.
 . | physicsSettled | boolean | Whether this item is settled by gravity.
 . | physicsSettledTimer | integer | How many ticks the item has been settling. Once it has reached 60, it will be settled.
 . | isStatic | boolean | Whether the item is immovable.
 . | isInPocket | boolean | Whether the item is being held in hand or in inventory.
-. | rigidBody | [RigidBody](#/types/RigidBody.md) | The rigid body representing the physics of this item.
-❓❗| vehicle | [Vehicle](#/types/Vehicle.md) | Only valid if item type is a Key (`27`); The vehicle which this item is a key for.
+. | rigidBody | [RigidBody](#/RigidBody.md) | The rigid body representing the physics of this item.
+❓❗| vehicle | [Vehicle](#/Vehicle.md) | Only valid if item type is a Key (`27`); The vehicle which this item is a key for.
 ❓❗| grenadePrimer | [Player](#/types/Player.md) | Only valid if item type is a Grenade (`13`); The player who primed this grenade.
 💾❗| phoneTexture | integer | Only valid if item type is a Cell Phone (`25`); The phone's texture ID. 0 for white, 1 for black.
 ❗| phoneNumber | integer | Only valid if item type is a Cell Phone (`25`); The number used to call this phone.
@@ -102,7 +102,7 @@ Info | Field | Type | Description
 💾❗| phoneStatus | integer | Only valid if item type is a Cell Phone (`25`); The status of the phone. 0 for idle, 1 for phone book, 2 for calling/ringing, 3 for call in progress, 4 for busy tone, 5 for out of service
 💾❗| displayPhoneNumber | integer | Only valid if item type is a Cell Phone (`25`); The number currently displayed on the phone.
 ❗| enteredPhoneNumber | integer | Only valid if item type is a Cell Phone (`25`);  The number that has been entered on the phone. Will reset upon reaching 4 digits.
-❓❗| connectedPhone | [Item](#/types/Item.md) | Only valid if item type is a Cell Phone (`25`); The phone that this phone is connected to.
+❓❗| connectedPhone | [Item](#/Item.md) | Only valid if item type is a Cell Phone (`25`); The phone that this phone is connected to.
 
 ## Methods
 
