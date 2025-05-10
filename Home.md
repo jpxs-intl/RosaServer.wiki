@@ -150,18 +150,18 @@ With RosaServerCore you can type `listvehicletypes` in the console to see a full
 ID | Name
 --- | ---
 0 | Town Car
-1 | Town Car 2 (.34 Town Car)
-2 | Metro (.34 Metro)
-3 | Limo (.34 Limousine)
+1 | Town Car 2 (Broken, Old Town Car Model with a Modeled Bumper.)
+2 | Metro (Broken, was used prior to 0.32. Very slow coupe)
+3 | Limo (Broken, was used prior to 0.32 by Megacorp before being replaced by the Town Car)
 4 | Turbo
 5 | Turbo S
 6 | Beamer
 7 | Van
-8 | Van 2 (Invisible right now)
+8 | Van 2 (Identical to Van but without a model or collision)
 9 | Minivan
-10 | Truck (Old, unused truck)
-11 | Trailer (Old, unused trailer)
-12 | Helicopter
+10 | Truck (Broken. Was seen in tweets as early as 2013.)
+11 | Trailer (Broken. Was seen in tweets as early as 2013. Was intended to be attached to the Truck)
+12 | Helicopter(Completely invisible besides the Propeller. Missing audio)
 13 | Train
 14 | No-clip vehicle
 15 | Hatchback
@@ -282,7 +282,8 @@ ID | Name
 4 |Pentacom
 5 |Prodocon
 6 |Megacorp
-17 |Civilian
+7-16 |Unused. labeled as team 7, team 8, so on
+17 |Civilian/Spectator
 
 # Game Types
 ID | Type
